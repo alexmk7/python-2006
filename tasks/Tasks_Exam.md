@@ -1,6 +1,22 @@
-## Общие условия для задач 1-4
+## Общие условия для задач
 
-### Данные
+Решения сдаются одним zip или tar.gz архивом. Имя файла — ваши имя и фамилия, например maxim_petrov.zip.
+
+Внутри архива каждая задача лежит в отдельной директории task_N, а в ней — файл calc_data.py:
+
+maxim_petrov.zip
+├── task_1/
+│   └── calc_data.py
+├── task_2/
+│   └── calc_data.py
+├── task_3/
+│   └── calc_data.py
+├── task_4/
+│   └── calc_data.py
+└── task_5/
+    └── calc_data.py
+
+### Данные для задач 1-4
 
 Биржа `Binance` публикует архив торгов: https://data.binance.vision/?prefix=data/spot/daily/trades/
 Название директории (тикер) совпадает с валютной парой. Для `BTCUSDT`: базовый актив — `BTC`, котируемая валюта — `USDT`.
