@@ -4,6 +4,7 @@
 
 Внутри архива каждая задача лежит в отдельной директории task_N, а в ней — файл calc_data.py:
 
+```
 maxim_petrov.zip
 ├── task_1/
 │   └── calc_data.py
@@ -15,6 +16,7 @@ maxim_petrov.zip
 │   └── calc_data.py
 └── task_5/
     └── calc_data.py
+```
 
 ### Данные для задач 1-4
 
